@@ -1,40 +1,37 @@
-# Chat & Screen Sharing System
+# 🖥️ Python Chat & Screen Sharing System
 
-This is a **console-based chat and screen sharing system** built using **Python**.  
-The system uses **socket programming and multithreading** for real-time chat communication and integrates the **VidStream library** to enable live screen sharing between connected clients.
+A lightweight, console-based application that brings together real-time text communication and live screen sharing. Built entirely in Python, this project leverages TCP socket programming, multithreading, and the VidStream library to deliver a seamless client-server networking experience.
 
-## Technology Stack
+## 🛠️ Technology Stack
+* **Core Language:** Python 3
+* **Networking:** TCP Socket Programming
+* **Concurrency:** Multithreading (for parallel client handling)
+* **Media Streaming:** VidStream Library
+* **Design Pattern:** Client-Server Architecture
 
-- Python 3
-- Socket Programming (TCP)
-- Multithreading
-- VidStream Library (for screen sharing)
-- Client–Server Architecture
+## ✨ Key Features
+* **Multi-Client Chat:** Supports concurrent users in a single, centralized chat room via TCP sockets.
+* **Instant Broadcasting:** Relays incoming messages to all active clients in real-time.
+* **Live Screen Sharing:** Integrates VidStream to capture and broadcast the user's screen seamlessly.
+* **Asynchronous Execution:** Utilizes separate threads to manage multiple client connections and background processes simultaneously.
+* **Interactive Interface:** Features a clean, menu-driven console interface for easy navigation.
+* **Status Alerts:** Automatically notifies the chat room when users join or disconnect.
 
-## Features
+## 🏗️ System Architecture
 
-- Multi-client chat system using TCP sockets  
-- Real-time message broadcasting to connected clients  
-- Screen sharing using the VidStream library  
-- Separate threads for handling multiple clients concurrently  
-- Console-based menu-driven client interface  
-- Client join and leave notifications  
+### Server Application
+* Manages inbound connections from multiple clients.
+* Acts as the central hub, broadcasting messages across the network.
+* Hosts a dedicated screen-sharing server on an independent port.
 
-## System Architecture
+### Client Application
+* Establishes a connection to the main chat server.
+* Handles both the transmission and reception of live chat messages.
+* Captures and streams screen data directly using VidStream.
 
-### Server
-- Handles multiple client connections
-- Broadcasts chat messages to all connected clients
-- Runs a separate screen sharing server on a dedicated port
-
-### Client
-- Connects to the central chat server
-- Sends and receives chat messages
-- Streams screen content using VidStream
-
-## How to Run
+## 🚀 Getting Started
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/Chat-Screen-Sharing-System.git
+git clone [https://github.com/Anusha-hasan25/Chat-Screen-Sharing-System.git](https://github.com/Anusha-hasan25/Chat-Screen-Sharing-System.git)
 cd Chat-Screen-Sharing-System
